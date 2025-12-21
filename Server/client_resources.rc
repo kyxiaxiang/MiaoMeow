@@ -1,0 +1,10 @@
+#include "resource.h"
+
+// 嵌入客户端模板
+// 注意：路径是相对于.rc文件的位置
+IDR_CLIENT_X86_64   RCDATA  "..\\bin\\client-x86_64"
+IDR_CLIENT_AARCH64  RCDATA  "..\\bin\\client-aarch64"
+IDR_CLIENT_I686     RCDATA  "..\\bin\\client-i686"
+IDR_CLIENT_MIPS     RCDATA  "..\\bin\\client-mips"
+IDR_CLIENT_MIPS64   RCDATA  "..\\bin\\client-mips64"
+
