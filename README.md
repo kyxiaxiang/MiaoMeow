@@ -62,9 +62,9 @@
 - [x] 文件管理系统
 - [x] 流量加密
 - [x] 图形化界面
-- [ ] 进程管理
-- [ ] execve 监控规避
-- [ ] 反向 SOCKS5 代理
+- [x] 进程管理
+- [x] execve 监控规避
+- [x] 反向 SOCKS5 代理
 - [ ] 权限持久化
 - [ ] 高级流量/静态规避
 
@@ -72,9 +72,7 @@
 
 #### 近期计划
 
-- **进程管理** - 远程进程查看和控制
-- **监控规避** - 规避基于 execve 等系统调用的监控
-- **SOCKS5 代理** - 反向代理功能
+继续持续性懒癌
 
 #### 长期目标
 
@@ -139,9 +137,9 @@
 - [x] File management system
 - [x] Traffic encryption
 - [x] Graphical interface
-- [ ] Process management
-- [ ] execve monitoring evasion
-- [ ] Reverse SOCKS5 proxy
+- [x] Process management
+- [x] execve monitoring evasion
+- [x] Reverse SOCKS5 proxy
 - [ ] Privilege persistence
 - [ ] Advanced traffic/static evasion
 
@@ -149,9 +147,9 @@
 
 #### Short-term Plans
 
-- **Process Management** - Remote process viewing and control
-- **Monitoring Evasion** - Evade monitoring based on execve and other system calls
-- **SOCKS5 Proxy** - Reverse proxy functionality
+while(true){
+  Sleep(1000);
+}
 
 #### Long-term Goals
 
